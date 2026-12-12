@@ -8,6 +8,7 @@ desktop-runtime/
 data/
 exports/
 THE_GOOD_SIDE/**/FINAL_EXPORT/*.mp4
+public/cache/**/*.mp4
 *.log
 .env
 .env.*

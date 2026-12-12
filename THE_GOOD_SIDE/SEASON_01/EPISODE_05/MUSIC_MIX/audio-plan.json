@@ -1,0 +1,46 @@
+{
+  "music": {
+    "enabled": true,
+    "gain": 0.165,
+    "loopSeconds": 16,
+    "duckEnabled": true,
+    "duckAmount": 0.7,
+    "duckRatio": 9
+  },
+  "dialogueGain": 1,
+  "stingerGain": 0.887,
+  "stingers": [
+    {
+      "segmentIndex": 1,
+      "atSeconds": 19.267,
+      "durationSeconds": 1.4,
+      "variant": 0
+    },
+    {
+      "segmentIndex": 2,
+      "atSeconds": 38.067,
+      "durationSeconds": 1.4,
+      "variant": 1
+    },
+    {
+      "segmentIndex": 3,
+      "atSeconds": 71.7,
+      "durationSeconds": 1.4,
+      "variant": 2
+    },
+    {
+      "segmentIndex": 4,
+      "atSeconds": 86,
+      "durationSeconds": 1.4,
+      "variant": 0
+    },
+    {
+      "segmentIndex": 5,
+      "atSeconds": 109.7,
+      "durationSeconds": 1.4,
+      "variant": 1
+    }
+  ],
+  "duckWindows": 24,
+  "mixed": true
+}

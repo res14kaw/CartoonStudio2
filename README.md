@@ -5,6 +5,11 @@ Studio. This repository contains the `cartoon_studio` Python engine, THE GOOD
 SIDE series bible and production manifests, Sitcom Studio 2.0 UI, Electron
 entrypoints, Remotion composition, and automated tests.
 
+This checkout is a standalone Cartoon Studio product. Its Windows entrypoint
+is `desktop/main-good-side.mjs`, its package identity is `Cartoon Studio`, and
+the desktop shell exposes only the sitcom workspace; the wildlife program and
+its separate repository are not part of this product surface.
+
 ## Scope
 
 - `cartoon_studio/` — Python animation, audio, art direction, and supervisor

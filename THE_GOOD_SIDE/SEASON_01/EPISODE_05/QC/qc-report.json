@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "resolution",
+      "label": "Video is 1920x1080",
+      "passed": true,
+      "detail": "1920x1080 (h264)"
+    },
+    {
+      "name": "audio-stream",
+      "label": "MP4 has an audio stream",
+      "passed": true,
+      "detail": "aac 2ch"
+    },
+    {
+      "name": "zero-black-frames",
+      "label": "Zero black frames",
+      "passed": true,
+      "detail": "0 black segment(s) detected"
+    },
+    {
+      "name": "duration",
+      "label": "Positive duration",
+      "passed": true,
+      "detail": "144.679s"
+    },
+    {
+      "name": "thumbnail-1280x720",
+      "label": "Thumbnail is 1280x720",
+      "passed": true,
+      "detail": "1280x720"
+    }
+  ],
+  "width": 1920,
+  "height": 1080,
+  "hasAudio": true,
+  "blackFrameCount": 0,
+  "durationSeconds": 144.678542,
+  "probe": {
+    "width": 1920,
+    "height": 1080,
+    "durationSeconds": 144.678542,
+    "hasAudio": true
+  },
+  "sha256": "127583acfc991aa35b72244dab1d61a3f0cdebf528c69af6a5bbad14ab549537",
+  "video": "S01E05-noah-grace-and-caleb-solve-the-missing-winter-coat-mystery-n.mp4",
+  "thumbnail": "S01E05-noah-grace-and-caleb-solve-the-missing-winter-coat-mystery-n-thumbnail-1280x720.png"
+}

@@ -1,0 +1,100 @@
+{
+  "show": "THE GOOD SIDE",
+  "title": "THE GOOD SIDE — Episode 5 — Noah, Grace, and Caleb solve the missing winter coat mystery; Noah wears a navy hoodie,…",
+  "code": "S01E05",
+  "episodeNumber": 5,
+  "season": 1,
+  "premise": "Noah, Grace, and Caleb solve the missing winter coat mystery; Noah wears a navy hoodie, Grace changes from church dress to winter coat, Caleb wears a red scarf",
+  "mode": "full",
+  "approvedCastIds": [],
+  "createdAt": "2026-12-12T06:30:00.748Z",
+  "steps": [
+    {
+      "step": 1,
+      "id": "screenplay",
+      "name": "Write multi-scene screenplay",
+      "status": "complete",
+      "detail": "6 scenes"
+    },
+    {
+      "step": 2,
+      "id": "continuity",
+      "name": "Validate continuity against the official 12-character ensemble",
+      "status": "complete",
+      "detail": "6 speakers (6 canon, 0 proposed)"
+    },
+    {
+      "step": 3,
+      "id": "storyboard",
+      "name": "Generate scene list and storyboard",
+      "status": "complete",
+      "detail": "24 panels"
+    },
+    {
+      "step": 4,
+      "id": "backgrounds",
+      "name": "Load reusable Krita/painted 1920x1080 backgrounds",
+      "status": "complete",
+      "detail": "0 reusable, 6 total"
+    },
+    {
+      "step": 5,
+      "id": "voices",
+      "name": "Synthesize distinct Kokoro/SAPI/Edge voices",
+      "status": "complete",
+      "detail": "windows-sapi"
+    },
+    {
+      "step": 6,
+      "id": "lip-sync",
+      "name": "Compute Rhubarb/amplitude lip-sync cues",
+      "status": "complete",
+      "detail": "1325 cues"
+    },
+    {
+      "step": 7,
+      "id": "animation",
+      "name": "Animate characters, expressions and camera cuts at 1920x1080",
+      "status": "complete",
+      "detail": "1920x1080 @ 30fps, 144.679s"
+    },
+    {
+      "step": 8,
+      "id": "audio-mix",
+      "name": "Mix background music and scene stingers with auto-ducking",
+      "status": "complete",
+      "detail": "5 stingers"
+    },
+    {
+      "step": 9,
+      "id": "qc-export",
+      "name": "Run automated QC and export MP4 + 1280x720 thumbnail to FINAL_EXPORT",
+      "status": "complete",
+      "detail": "THE_GOOD_SIDE/SEASON_01/EPISODE_05/FINAL_EXPORT/S01E05-noah-grace-and-caleb-solve-the-missing-winter-coat-mystery-n.mp4"
+    }
+  ],
+  "folders": {
+    "root": "THE_GOOD_SIDE",
+    "episode": "THE_GOOD_SIDE/SEASON_01/EPISODE_05",
+    "finalExport": "THE_GOOD_SIDE/SEASON_01/EPISODE_05/FINAL_EXPORT"
+  },
+  "scaffold": {
+    "dirsCreated": 0,
+    "filesWritten": []
+  },
+  "assetInventory": {
+    "backgrounds": 18,
+    "characterReferences": {},
+    "props": 0,
+    "music": 0,
+    "soundEffects": 0,
+    "sourceProjects": []
+  },
+  "status": "complete",
+  "exports": {
+    "video": "C:\\Users\\res14\\Documents\\Codex\\cartoon-backup-target-20261212\\THE_GOOD_SIDE\\SEASON_01\\EPISODE_05\\FINAL_EXPORT\\S01E05-noah-grace-and-caleb-solve-the-missing-winter-coat-mystery-n.mp4",
+    "thumbnail": "C:\\Users\\res14\\Documents\\Codex\\cartoon-backup-target-20261212\\THE_GOOD_SIDE\\SEASON_01\\EPISODE_05\\FINAL_EXPORT\\S01E05-noah-grace-and-caleb-solve-the-missing-winter-coat-mystery-n-thumbnail-1280x720.png",
+    "qcPassed": true,
+    "sha256": "127583acfc991aa35b72244dab1d61a3f0cdebf528c69af6a5bbad14ab549537"
+  }
+}
